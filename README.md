@@ -18,6 +18,16 @@ npm run dev
 
 The app runs at http://localhost:3000. API endpoints are under `/api/tasks`.
 
+Default branch: `main`.
+
+To push to GitHub (SSH), create the empty repo `task-mgt-web-app` in your `janejanejane` account, then:
+
+```bash
+git remote add origin git@github.com:janejanejane/task-mgt-web-app.git
+git branch -M main
+git push -u origin main
+```
+
 Sanity check (ensure server is running in another terminal):
 
 ```bash
