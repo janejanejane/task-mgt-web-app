@@ -1,0 +1,6 @@
+{
+  "name": "task-manager-agent",
+  "description": "Agent that can scaffold and modify the task manager project, run sanity checks, and generate simple routes or components on demand.",
+  "triggers": ["scaffold", "generate task", "add api", "create component"],
+  "version": "0.1.0"
+}
